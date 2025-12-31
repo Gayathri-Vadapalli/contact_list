@@ -149,16 +149,23 @@ npm run lint
 
 ## Dependencies Summary
 
-### Production Dependencies (3)
+### Production Dependencies (5)
 1. `react` - Core React library
 2. `react-dom` - React DOM rendering
-3. `@fortawesome/*` - Icon libraries (3 packages)
+3. `@fortawesome/fontawesome-svg-core` - FontAwesome core library
+4. `@fortawesome/free-solid-svg-icons` - FontAwesome solid icons
+5. `@fortawesome/react-fontawesome` - FontAwesome React integration
 
-### Development Dependencies (8)
-1. Build tools: `vite`, `@vitejs/plugin-react`
-2. Linting: `eslint` and plugins (3 packages)
-3. Type definitions: `@types/react`, `@types/react-dom`
-4. Globals: `globals` package
+### Development Dependencies (9)
+1. `vite` - Build tool and dev server
+2. `@vitejs/plugin-react` - Vite React plugin
+3. `eslint` - JavaScript linter
+4. `@eslint/js` - ESLint core rules
+5. `eslint-plugin-react-hooks` - React Hooks ESLint plugin
+6. `eslint-plugin-react-refresh` - React Refresh ESLint plugin
+7. `@types/react` - React type definitions
+8. `@types/react-dom` - React DOM type definitions
+9. `globals` - Global identifiers for ESLint
 
 ### Total Bundle Size
 - Minimal and optimized
