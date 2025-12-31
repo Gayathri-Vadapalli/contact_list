@@ -2,6 +2,12 @@
 
 A modern, feature-rich contact management application built with React and Vite. This application provides a comprehensive interface for managing contacts with advanced features like bulk operations, search, filtering, and responsive design.
 
+## 📘 Tech Stack
+
+For a detailed overview of all technologies, tools, and libraries used in this project, see [TECH_STACK.md](./TECH_STACK.md).
+
+**Quick Overview**: React 19 + Vite 7 + FontAwesome + ESLint
+
 ## 🚀 Live Demo
 
 [Live Application here](https://contact-list-lac-five.vercel.app/)
